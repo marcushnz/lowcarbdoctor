@@ -60,7 +60,7 @@ nav .wrap{max-width:1440px;display:flex;justify-content:center;padding-top:32px;
 <style>
 .book{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:48px;align-items:center}
 .cover{display:block;width:min(340px,75vw);height:auto;justify-self:center;border-radius:4px 10px 10px 4px;box-shadow:0 24px 48px rgba(0,0,0,.28)}
-.book h2{font-size:clamp(38px,5vw,56px)}.also{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center;margin-top:20px;font-size:16px;color:var(--mut)}.btn.sm{min-height:44px;padding:0 20px;font-size:15px;color:var(--dk)}.btn.red{background:#c8102e;border-color:#c8102e;color:#fff}.btn.red:hover{background:#a50d26;border-color:#a50d26}.btn.big{min-height:56px;padding:0 32px;font-size:18px}
+.book h2{font-size:clamp(38px,5vw,56px)}.also .bg{display:flex;gap:12px;flex:none}.also span:first-child{white-space:nowrap}@media(max-width:480px){.also{flex-wrap:wrap}}.also{display:flex;flex-wrap:nowrap;gap:10px 12px;align-items:center;margin-top:20px;font-size:16px;color:var(--mut)}.btn.sm{min-height:44px;padding:0 22px;font-size:15px}.btn.red{background:#c8102e;border-color:#c8102e;color:#fff}.btn.red:hover{background:#a50d26;border-color:#a50d26}.btn.big{min-height:56px;padding:0 32px;font-size:18px}
 .book p.b{font-size:18px;color:var(--mut);margin:18px 0 0;max-width:34em}
 </style>
 <section class="band" id="book" style="background:var(--soft)"><div class="wrap book">
@@ -68,8 +68,8 @@ nav .wrap{max-width:1440px;display:flex;justify-content:center;padding-top:32px;
 <div><p class="kick">The book</p><h2>The Food Fix</h2>
 <p class="b">Why carbohydrates are making us sick, and how to change that. A General Practitioner's plain-English guide to the science of metabolic health and how to put it into practice at home. Available as an e-book and audiobook.</p>
 <div class="cta"><a class="btn big" href="https://www.amazon.com/dp/B0GYDXXVQC" target="_blank" rel="noopener">Buy The Food Fix on Kindle</a></div>
-<div class="also"><span>Also available as an e-book on</span><a class="btn ghost sm" href="https://www.kobo.com/nz/en/ebook/the-food-fix-2" target="_blank" rel="noopener">Kobo</a></div>
-<div class="also"><span>Listen to the audiobook on</span><a class="btn ghost sm" href="https://www.audible.com/pd/The-Food-Fix-Audiobook/B0HQC2NDPS" target="_blank" rel="noopener">Audible</a><a class="btn ghost sm" href="https://open.spotify.com/show/3BcSzagH5rVw5VU35jRLMh" target="_blank" rel="noopener">Spotify</a></div></div>
+<div class="also"><span>Also available as an e-book on</span><span class="bg"><a class="btn sm" href="https://www.kobo.com/nz/en/ebook/the-food-fix-2" target="_blank" rel="noopener">Kobo</a></span></div>
+<div class="also"><span>Listen to the audiobook on</span><span class="bg"><a class="btn sm" href="https://www.audible.com/pd/The-Food-Fix-Audiobook/B0HQC2NDPS" target="_blank" rel="noopener">Audible</a><a class="btn sm" href="https://open.spotify.com/show/3BcSzagH5rVw5VU35jRLMh" target="_blank" rel="noopener">Spotify</a></span></div></div>
 </div></section>
 
 <style>

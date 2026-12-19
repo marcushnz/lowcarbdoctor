@@ -25,7 +25,7 @@ a{color:inherit}
 <body>
 
 <style>
-header{background:var(--dk);color:var(--on-dk)}
+header,.topbar{background:var(--dk);color:var(--on-dk)}@media(min-width:700px){.topbar{position:sticky;top:0;z-index:10;box-shadow:0 2px 12px rgba(0,0,0,.25)}html{scroll-padding-top:170px}}
 nav .wrap{max-width:1440px;display:flex;justify-content:center;padding-top:32px;padding-bottom:16px}
 .logo{position:relative;top:6px;display:flex;gap:10px;align-items:center;text-decoration:none;font:700 22px Outfit,sans-serif}
 .links{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:clamp(12px,2vw,18px);font-weight:800;text-transform:uppercase;letter-spacing:.02em}.consult{border-top:1px solid rgba(255,255,255,.15);border-bottom:1px solid rgba(255,255,255,.15)}.consult .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:center;padding-block:12px;text-align:center}.consult b{font:600 19px Outfit,sans-serif}.consult span{color:var(--dk-mut);font-size:15px}.consult .btn{min-height:44px}.consult .addr{overflow-wrap:anywhere}.links div{display:flex;gap:clamp(14px,2vw,26px);white-space:nowrap}@media(max-width:560px){.links div{flex-wrap:wrap;justify-content:center;row-gap:4px;column-gap:16px}}
@@ -39,11 +39,13 @@ nav .wrap{max-width:1440px;display:flex;justify-content:center;padding-top:32px;
 .stat b{font:700 40px Outfit,sans-serif;color:var(--ac-dk)}
 .me{margin:0;justify-self:center;width:min(100%,460px)}.me img{display:block;width:100%;height:auto;border-radius:28px;border:6px solid var(--on-dk);box-shadow:0 24px 60px rgba(0,0,0,.35)}.me figcaption{margin-top:14px;text-align:center;font-size:15px;color:var(--dk-mut)}
 </style>
-<header>
+<div class="topbar">
 <nav><div class="wrap">
 <div class="links"><div><a href="#resources">Resources</a><a href="https://is.gd/LowCarbPractitioners" target="_blank" rel="noopener">Global Practitioners Map</a><a href="#book">The Food Fix</a><a href="https://lowcarbdoctor.substack.com/" target="_blank" rel="noopener">Substack</a></div><div><a href="https://docs.google.com/document/d/1O3qGvIccBUZE_loBsHQcQRA_Oiqj1lzXTRhG2V5O6vQ/edit?usp=sharing" target="_blank" rel="noopener">Recipe Book</a><a href="https://www.google.com/maps/d/viewer?mid=1BBu7NyC-scdX5BOuQ7I7GJeya2sSkXQ" target="_blank" rel="noopener">Low Carb Eateries</a><a href="#walk">Walk &amp; Talk Low Carb</a></div></div>
 </div></nav>
 <div class="consult"><div class="wrap"><b>Arrange a consultation</b><a class="btn" href="mailto:marcushnz@outlook.co.nz?subject=Consultation%20enquiry">Get in touch</a></div></div>
+</div>
+<header>
 <div class="wrap hero" id="top">
 <div>
 <h1>Eat real food and take back your metabolic health.</h1>

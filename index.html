@@ -28,7 +28,7 @@ a{color:inherit}
 header{background:var(--dk);color:var(--on-dk)}
 nav .wrap{max-width:1440px;display:flex;justify-content:center;padding-top:32px;padding-bottom:16px}
 .logo{position:relative;top:6px;display:flex;gap:10px;align-items:center;text-decoration:none;font:700 22px Outfit,sans-serif}
-.links{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:clamp(12px,2vw,18px);font-weight:800;text-transform:uppercase;letter-spacing:.02em}.links div{display:flex;gap:clamp(14px,2vw,26px);white-space:nowrap}@media(max-width:560px){.links div{flex-wrap:wrap;justify-content:center;row-gap:4px;column-gap:16px}}
+.links{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:clamp(12px,2vw,18px);font-weight:800;text-transform:uppercase;letter-spacing:.02em}.consult{border-top:1px solid rgba(255,255,255,.15);border-bottom:1px solid rgba(255,255,255,.15)}.consult .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:center;padding-block:12px;text-align:center}.consult b{font:600 19px Outfit,sans-serif}.consult span{color:var(--dk-mut);font-size:15px}.consult .btn{min-height:44px}.consult .addr{overflow-wrap:anywhere}.links div{display:flex;gap:clamp(14px,2vw,26px);white-space:nowrap}@media(max-width:560px){.links div{flex-wrap:wrap;justify-content:center;row-gap:4px;column-gap:16px}}
 .links a{text-decoration:none;padding:10px 0}
 .hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:40px;align-items:start;padding-block:clamp(40px,7vw,96px)}
 .hero h1{font-size:clamp(40px,5.6vw,64px);font-weight:700}
@@ -43,15 +43,32 @@ nav .wrap{max-width:1440px;display:flex;justify-content:center;padding-top:32px;
 <nav><div class="wrap">
 <div class="links"><div><a href="#resources">Resources</a><a href="https://is.gd/LowCarbPractitioners">Global Practitioners Map</a><a href="#book">The Food Fix</a><a href="https://lowcarbdoctor.substack.com/">Substack</a></div><div><a href="https://docs.google.com/document/d/1O3qGvIccBUZE_loBsHQcQRA_Oiqj1lzXTRhG2V5O6vQ/edit?usp=sharing">Recipe Book</a><a href="https://www.google.com/maps/d/viewer?mid=1BBu7NyC-scdX5BOuQ7I7GJeya2sSkXQ">Low Carb Eateries</a><a href="#walk">Walk &amp; Talk Low Carb</a></div></div>
 </div></nav>
+<div class="consult"><div class="wrap"><b>Arrange a consultation</b><a class="btn" href="mailto:marcushnz@outlook.co.nz?subject=Consultation%20enquiry">Get in touch</a></div></div>
 <div class="wrap hero" id="top">
 <div>
 <h1>Eat real food and take back your metabolic health.</h1>
 <p class="lead">Practical, evidence-based support for therapeutic carbohydrate reduction, from a New Zealand General Practitioner and a worldwide community living it every day.</p>
-<div class="cta"><a class="btn" href="https://www.facebook.com/groups/311306182986587">Join the Facebook group</a><a class="btn ghost" href="#newsletter">Get the newsletter</a></div>
+<div class="cta"><a class="btn" href="https://www.facebook.com/groups/311306182986587">Join the Facebook group</a><a class="btn ghost" href="#book">Get The Food Fix</a><a class="btn ghost" href="#newsletter">Get the newsletter</a></div>
 </div>
 <figure class="me"><img src="marcus.jpg" width="800" height="800" alt="Painted portrait of Dr Marcus Hawkins, smiling, in a blue shirt"><figcaption>Dr Marcus Hawkins, FRNZCGP<br>General Practitioner</figcaption></figure>
 </div>
 </header>
+
+<main>
+<style>
+.book{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:48px;align-items:center}
+.cover{display:block;width:min(340px,75vw);height:auto;justify-self:center;border-radius:4px 10px 10px 4px;box-shadow:0 24px 48px rgba(0,0,0,.28)}
+.book h2{font-size:clamp(38px,5vw,56px)}.also{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center;margin-top:20px;font-size:16px;color:var(--mut)}.btn.sm{min-height:44px;padding:0 20px;font-size:15px;color:var(--dk)}.btn.big{min-height:56px;padding:0 32px;font-size:18px}
+.book p.b{font-size:18px;color:var(--mut);margin:18px 0 0;max-width:34em}
+</style>
+<section class="band" id="book" style="background:var(--soft)"><div class="wrap book">
+<img class="cover" src="cover.jpg" width="600" height="965" alt="Cover of The Food Fix by Dr Marcus Hawkins">
+<div><p class="kick">The book</p><h2>The Food Fix</h2>
+<p class="b">Why carbohydrates are making us sick, and how to change that. A General Practitioner's plain-English guide to the science of metabolic health and how to put it into practice at home. Available as an e-book and audiobook.</p>
+<div class="cta"><a class="btn big" href="https://www.amazon.com/dp/B0GYDXXVQC">Buy The Food Fix on Kindle</a></div>
+<div class="also"><span>Also available as an e-book on</span><a class="btn ghost sm" href="https://www.kobo.com/nz/en/ebook/the-food-fix-2">Kobo</a></div>
+<div class="also"><span>Listen to the audiobook on</span><a class="btn ghost sm" href="https://www.audible.com/pd/The-Food-Fix-Audiobook/B0HQC2NDPS">Audible</a><a class="btn ghost sm" href="https://open.spotify.com/show/3BcSzagH5rVw5VU35jRLMh">Spotify</a></div></div>
+</div></section>
 
 <style>
 section.band{padding-block:clamp(56px,8vw,104px)}
@@ -63,7 +80,6 @@ h2{font-size:clamp(32px,4vw,46px);max-width:18em}
 .card a.more{font-weight:600;padding:10px 0;text-underline-offset:4px}
 .orgh{font-size:24px;margin:56px 0 18px}.orgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px}.org{display:grid;gap:4px;padding:20px 24px;border-radius:16px;background:var(--soft);text-decoration:none}.org b{font:600 18px Outfit,sans-serif;color:var(--dk)}.org span{color:var(--mut);font-size:15px}.org[href]:hover b{text-decoration:underline}
 </style>
-<main>
 <section class="band" id="resources"><div class="wrap">
 <p class="kick">Built by the community</p>
 <h2>Everything you need to go low carb, in one place</h2>
@@ -101,18 +117,6 @@ h2{font-size:clamp(32px,4vw,46px);max-width:18em}
 </div></section>
 
 <style>
-.book{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:48px;align-items:center}
-.cover{display:block;width:min(280px,70vw);height:auto;justify-self:center;border-radius:4px 10px 10px 4px;box-shadow:0 24px 48px rgba(0,0,0,.28)}
-.book p.b{font-size:18px;color:var(--mut);margin:18px 0 0;max-width:34em}
-</style>
-<section class="band" id="book"><div class="wrap book">
-<img class="cover" src="cover.jpg" width="600" height="965" alt="Cover of The Food Fix by Dr Marcus Hawkins">
-<div><p class="kick">The book</p><h2>The Food Fix</h2>
-<p class="b">Why carbohydrates are making us sick, and how to change that. A General Practitioner's plain-English guide to the science of metabolic health and how to put it into practice at home. Available as an e-book and audiobook.</p>
-<div class="cta"><a class="btn" href="https://www.amazon.com/dp/B0GYDXXVQC">Get it on Kindle</a></div></div>
-</div></section>
-
-<style>
 #newsletter{background:var(--dk);color:var(--on-dk)}
 .nl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:40px;align-items:center}
 .nl .kick{color:var(--ac-dk)}.nl p.b{color:var(--dk-mut);font-size:18px;margin:16px 0 0;max-width:32em}
@@ -138,14 +142,13 @@ form .btn{min-height:52px;cursor:pointer;font:600 16px Inter,sans-serif}
 .about p{font-size:18px;color:var(--mut);margin:18px 0 0}
 .creds{background:var(--soft);border-radius:20px;padding:32px;display:grid;gap:18px}
 .creds div{border-bottom:1px solid var(--line);padding-bottom:16px}.creds div:last-child{border:0;padding:0}
-.consult{margin-top:32px;padding:28px;border-radius:20px;border:2px solid var(--ac)}.consult h3{font-size:24px}.consult p{font-size:17px;margin:10px 0 20px}.consult p.addr{margin:14px 0 0;font-size:15px}.consult p.addr b{color:var(--ink);overflow-wrap:anywhere}
+
 .creds b{display:block;font:600 19px Outfit,sans-serif}.creds span{color:var(--mut);font-size:16px}
 </style>
 <section class="band" id="about"><div class="wrap about">
 <div><p class="kick">Who's behind it</p><h2>Dr Marcus Hawkins</h2>
 <p>After around 30 years as a conventional General Practitioner and hospital doctor, Marcus has spent the last decade helping patients use therapeutic carbohydrate reduction to improve type 2 diabetes, weight and metabolic health.</p>
-<p>He has published peer-reviewed research on low carb in New Zealand primary care, and started this group so more people could get good, practical support.</p>
-<div class="consult"><h3>Arrange a consultation</h3><p>Interested in one-to-one support with a low carb approach? Get in touch to arrange a consultation.</p><a class="btn" href="mailto:marcushnz@outlook.co.nz?subject=Consultation%20enquiry">Get in touch</a><p class="addr">or email <b>marcushnz@outlook.co.nz</b></p></div></div>
+<p>He has published peer-reviewed research on low carb in New Zealand primary care, and started this group so more people could get good, practical support.</p></div>
 <div class="creds">
 <div><b>BM BS BMedSci, FRNZCGP</b><span>University of Nottingham trained; Fellow of the Royal New Zealand College of General Practitioners</span></div>
 <div><b>General Practitioner</b><span>Auckland, New Zealand</span></div>
